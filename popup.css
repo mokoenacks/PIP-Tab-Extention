@@ -1,0 +1,38 @@
+body {
+  width: 220px;
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+  background: #1e1e2e;
+  color: #e0e0e8;
+  margin: 0;
+}
+h1 {
+  font-size: 15px;
+  margin: 0 0 12px;
+  text-align: center;
+}
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #6c5ce7;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #7c6df0;
+}
+button:active {
+  transform: scale(0.97);
+}
+#status {
+  font-size: 12px;
+  text-align: center;
+  color: #a0a0b8;
+  min-height: 16px;
+  margin-top: 8px;
+}
