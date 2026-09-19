@@ -1,11 +1,25 @@
 {
   "manifest_version": 3,
-  "name": "Tab PIP Overlay",
-  "version": "1.0",
+  "name": "Tabfloat",
+  "version": "2.0",
   "description": "Open current tab in a floating Picture‑in‑Picture window.",
-  "permissions": ["activeTab", "scripting", "storage"],
+  "permissions": [
+    "activeTab", 
+    "scripting", 
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
     "default_popup": "popup.html",
     "default_title": "Open Tab PIP"
+  },
+  "icons": {
+    "128": "icon.png"
   }
 }
